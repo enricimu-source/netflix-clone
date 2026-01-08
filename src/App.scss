@@ -1,20 +1,20 @@
-html, body {
+html,
+body {
   touch-action: manipulation;
 }
-.nav__logo{
+.nav__logo {
   width: 100px;
 }
 
 // Top nav bar
 .topNav {
- position: fixed;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  height: 64px;              /* IMPORTANT */
+  height: 64px; /* IMPORTANT */
   z-index: 50;
   background: linear-gradient(180deg, black, transparent);
-  
 }
 
 /* MAIN FLEX CONTAINER */
@@ -47,10 +47,10 @@ html, body {
 
 /* LANGUAGE SELECT */
 .lang-select {
-  background: rgba(0,0,0,.4);
+  background: rgba(0, 0, 0, 0.4);
   border: 1px solid #aaa;
   color: #fff;
-  font-size: .875rem;
+  font-size: 0.875rem;
   padding: 6px 10px;
 }
 
@@ -70,14 +70,14 @@ html, body {
   }
 }
 
-.header-right{
+.header-right {
   padding: 5px 15px;
 }
 // home banner
 .home-banner {
   position: relative;
   height: 100vh;
-  padding-top: 64px;   /* SAME AS NAVBAR HEIGHT */
+  padding-top: 64px; /* SAME AS NAVBAR HEIGHT */
   overflow: hidden;
   background: black;
 }
@@ -89,7 +89,7 @@ html, body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-   z-index: 0;
+  z-index: 0;
 }
 
 /* dark overlay */
@@ -117,10 +117,10 @@ html, body {
 /* content box */
 .our-story-content {
   max-width: 640px;
-  margin: 0 auto;              /* center container */
-  padding: 0 1rem;             /* mobile safety */
+  margin: 0 auto; /* center container */
+  padding: 0 1rem; /* mobile safety */
   color: white;
-  text-align: center;   
+  text-align: center;
 }
 
 /* text */
@@ -175,45 +175,44 @@ html, body {
   }
 }
 
-
 // Login Page
-.login{
+.login {
   height: 100vh;
   overflow: hidden;
 
-  .holder{
+  .holder {
     padding: 60px 68px 40px;
-  background-color: rgba(0, 0, 0, 0.75);
-  min-height: 460px;
-  width: 100%;
-  max-width: 450px;
+    background-color: rgba(0, 0, 0, 0.75);
+    min-height: 460px;
+    width: 100%;
+    max-width: 450px;
 
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 
-  z-index: 2;
+    z-index: 2;
 
-    input{
+    input {
       background-color: #333;
       border: 0;
       margin-bottom: 20px;
       color: #fff;
 
-       &::placeholder{
-        color: #fff;      // placeholder text color
+      &::placeholder {
+        color: #fff; // placeholder text color
         opacity: 0.8;
-       }
-       input :focus{
+      }
+      input :focus {
         outline: none;
-        background-color: #454545 ;
-       }
+        background-color: #454545;
+      }
     }
     button {
-      width: 100%;          // full width like Netflix 
-      padding: 10px;        // makes it taller
-      font-size: 12px;      // larger text
+      width: 100%; // full width like Netflix
+      padding: 10px; // makes it taller
+      font-size: 12px; // larger text
       font-weight: 600;
       background-color: #e50914;
       color: #fff;
@@ -224,19 +223,19 @@ html, body {
     }
   }
 
-  .shadow{
-    background-color: rgba(0,0,0,.4);
+  .shadow {
+    background-color: rgba(0, 0, 0, 0.4);
     position: absolute;
     top: 0;
     width: 100%;
     height: 100%;
   }
 
-  img{
+  img {
     max-width: 100%;
   }
 
-  .login-form-other{
+  .login-form-other {
     .login-signup-now {
       color: #737373;
       font-size: 16px;
@@ -248,7 +247,6 @@ html, body {
     }
   }
 }
-
 
 /* BACKGROUND IMAGE */
 .login img {
@@ -282,24 +280,22 @@ html, body {
   }
 }
 
-
 // Banner
 .banner {
   position: relative;
   height: 70vh;
   color: white;
   display: flex;
+  background-size: contain; 
   align-items: flex-end;
-  background-size: 70%;
   background-position: center top;
   background-repeat: no-repeat;
 }
 
-
 .banner__contents {
-   position: relative;
+  position: relative;
   z-index: 1;
-  padding: 0 3rem 4rem;   /* bottom padding instead of top */
+  padding: 0 3rem 4rem; /* bottom padding instead of top */
   max-width: 700px;
 }
 
@@ -318,12 +314,11 @@ html, body {
 /* MOBILE BANNER FIX */
 @media (max-width: 768px) {
   .banner {
-    height: 70vh;
-     background-position: center center;
+    background-position: center top;
   }
 
   .banner__contents {
-     padding: 0 1rem 2.5rem;
+    padding: 0 1rem 2.5rem;
     max-width: 100%;
   }
 
@@ -337,10 +332,10 @@ html, body {
   .banner__description {
     font-size: 0.85rem;
     line-height: 1.3;
-    max-height: 4.5em;              /* limits height */
+    max-height: 4.5em; /* limits height */
     overflow: hidden;
     display: -webkit-box;
-    -webkit-line-clamp: 3;        /* show only 3 lines */
+    -webkit-line-clamp: 3; /* show only 3 lines */
     line-clamp: 3;
     -webkit-box-orient: vertical;
   }
@@ -349,57 +344,53 @@ html, body {
   .banner__buttons button {
     padding: 6px 14px;
     font-size: 0.8rem;
-    
   }
 }
 
-
-
 // List
-.list{
-  >.row{
+.list {
+  > .row {
     flex-direction: column;
     margin: 0;
   }
-  .title{
+  .title {
     margin: 30px;
     margin-bottom: 0;
   }
   .row_posters {
     display: flex;
+    flex-wrap: nowrap;
     overflow-x: scroll;
-    overflow-y: hidden;
-    padding: 10px 0 10px 0;
+    padding: 10px 0;
+    scroll-behavior: smooth;
   }
-  .row_poster{
-    height:250px;
-    width:130px;
+  .row_poster {
+    height: auto;
+    width: 130px;
   }
-  
+
   .row_posters::-webkit-scrollbar {
     display: none;
   }
-  
+
   .row_poster {
     margin-right: 2px;
-    max-height: 300px; 
-    object-fit: contain;
+    max-height: 300px;
     opacity: 0.8;
     transition: transform 0.45s;
     width: 100%;
   }
- 
-  
+
   .row_poster:hover {
     cursor: pointer;
-    opacity: 1;  
+    opacity: 1;
     transform: scale(1.08);
   }
-  
+
   .row_posterLarge {
     max-height: 210px;
   }
-  
+
   .row_posterLarge:hover {
     opacity: 1;
     transform: scale(1.2);
@@ -422,7 +413,7 @@ html, body {
   width: 50%;
   max-height: 70vh;
   border-radius: 8px;
-  overflow: hidden;
+  overflow-x: scroll;
   // overflow-y: auto;
   position: relative;
   display: flex;
@@ -437,7 +428,7 @@ html, body {
 }
 
 .modal-content {
-  padding: 12px  15px;
+  padding: 12px 15px;
   color: white;
   flex: 1;
   display: flex;
@@ -449,7 +440,7 @@ html, body {
   font-size: 11px;
   line-height: 1.4;
   display: -webkit-box;
-  -webkit-line-clamp: 3;      /* number of lines */
+  -webkit-line-clamp: 3; /* number of lines */
   line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
@@ -486,11 +477,9 @@ html, body {
     height: 20vh;
   }
 
-  .modal-content p{
+  .modal-content p {
     font-size: 11px;
   }
-
-  
 }
 
 //search css
@@ -535,13 +524,12 @@ html, body {
   cursor: pointer;
 }
 
-.row_poster{
+.row_poster {
   height: 250px;
   width: 150px;
   padding: 10px;
 }
 @media (max-width: 768px) {
-
   .search-results {
     padding: 16px;
     padding-top: 72px;
@@ -558,4 +546,3 @@ html, body {
     border-radius: 6px;
   }
 }
-
